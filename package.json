@@ -1,0 +1,49 @@
+{
+  "name": "base-rug-checker",
+  "version": "1.0.0",
+  "description": "Rug pull and honeypot scanner for Base (Chain ID 8453) — Clanker, Virtuals, Aerodrome & Uniswap tokens: buy/sell simulation, taxes, proxy, LP lock & 0-100 risk score.",
+  "type": "module",
+  "bin": {
+    "base-rug-checker": "bin/base-rug-check.js",
+    "base-rug-check": "bin/base-rug-check.js"
+  },
+  "scripts": {
+    "start": "node bin/base-rug-check.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "base",
+    "base-chain",
+    "clanker",
+    "aerodrome",
+    "uniswap",
+    "rug-checker",
+    "honeypot",
+    "memecoin",
+    "token-scanner"
+  ],
+  "homepage": "https://blixvip.com/rug-pull-scanner",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/base-rug-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blixtrade/base-rug-checker/issues"
+  },
+  "license": "MIT",
+  "files": [
+    "bin",
+    "lib",
+    "index.js",
+    "index.d.ts"
+  ],
+  "main": "./index.js",
+  "exports": {
+    "types": "./index.d.ts",
+    "import": "./index.js"
+  },
+  "types": "./index.d.ts"
+}
