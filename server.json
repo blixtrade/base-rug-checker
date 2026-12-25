@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blixtrade/base-rug-checker",
+  "title": "Base (8453) Rug Checker MCP Server",
+  "description": "Zero-API-key Base (Chain ID 8453), Clanker, Virtuals, Aerodrome & Uniswap rug pull & honeypot scanner + MCP server.",
+  "version": "1.1.0",
+  "websiteUrl": "https://blixtrade.github.io/base-rug-checker/",
+  "repository": {
+    "url": "https://github.com/blixtrade/base-rug-checker",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "base-rug-checker",
+      "version": "1.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

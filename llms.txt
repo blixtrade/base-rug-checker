@@ -1,0 +1,32 @@
+# Base (8453) Rug Checker MCP Server
+
+> Zero-API-key Base (Chain ID 8453), Clanker, Virtuals, Aerodrome & Uniswap rug pull & honeypot scanner + MCP server.
+
+- Repository: https://github.com/blixtrade/base-rug-checker
+- Landing Page: https://blixtrade.github.io/base-rug-checker/
+- Ecosystem Hub (45+ tools): https://blixtrade.github.io
+- Organization: https://github.com/blixtrade
+- License: MIT (Zero runtime dependencies, zero API keys required)
+
+## Quick Run (CLI)
+
+```bash
+npx -y github:blixtrade/base-rug-checker --help
+```
+
+## Claude Desktop / Cursor / Windsurf MCP Config
+
+```json
+{
+  "mcpServers": {
+    "base-rug-checker": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:blixtrade/base-rug-checker",
+        "--mcp"
+      ]
+    }
+  }
+}
+```
