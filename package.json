@@ -1,6 +1,6 @@
 {
   "name": "base-rug-checker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Rug pull and honeypot scanner for Base (Chain ID 8453) — Clanker, Virtuals, Aerodrome & Uniswap tokens: buy/sell simulation, taxes, proxy, LP lock & 0-100 risk score.",
   "type": "module",
   "bin": {
